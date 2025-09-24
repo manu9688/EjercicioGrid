@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, auto);
+    text-align: center;
+    justify-content: center;
+}
+
+.header {
+    background-color: rgb(11, 11, 61);
+    align-content: center;
+    color: white;
+    width: auto;
+    height: 40px;
+    grid-column: 1 / 3;
+    grid-row: 1;
+
+
+}
+
+.menu {
+    background-color: rgb(241, 102, 102);
+    align-content: center;
+    color: white;
+    width: auto;
+    height: 40px;
+    grid-column: 3 / 6;
+    grid-row: 1;
+
+}
+
+.hero {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(76, 145, 234);
+    align-content: center;
+    color: white;
+    width: auto;
+    height: 300px;
+    grid-column: 1 / 6;
+    grid-row: 2;
+}
+
+.main {
+    background-color: rgb(4, 4, 25);
+    align-content: center;
+    color: white;
+    width: auto;
+    height: 250px;
+    grid-column: 1 / 4;
+    grid-row: 3/5;
+}
+
+.banner {
+    background-color: rgba(225, 186, 48, 0.9);
+    align-content: center;
+    color: black;
+    width: auto;
+    height: 90px;
+    grid-column: 1 / 6;
+    grid-row: 5;
+
+}
+
+.extra {
+    background-color: rgb(26, 180, 121);
+    align-content: center;
+    color: black;
+    width: auto;
+    height: auto;
+    grid-column: 5/ 6;
+    grid-row: 4;
+
+}
+
+.image {
+    background-color: rgb(173, 229, 238);
+    align-content: center;
+    color: black;
+    width: auto;
+    height: auto;
+    grid-column: 5/ 6;
+    grid-row: 3;
+
+}
+
+/* Teléfonos pequeños */
+@media (max-width: 480px) {
+    .contenedor {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header{
+    height: 50px;
+    }
+
+    .menu{
+        height: 60px;
+    }
+
+    .hero{
+        height: 120px;
+    }
+    .main{
+        height: 120px;
+    }
+    .extra{
+        height: 90px;
+    }
+    .image{
+        height: 90px;
+    }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .header{
+    grid-column: 1/6;
+}
+
+.menu{
+    height: 660px;
+    grid-column: 1;
+    grid-row: 3/6;
+
+}
+.main{
+ 
+grid-column:2/6;
+grid-row: 3;
+}
+.banner{
+
+    grid-column:2/6;
+    grid-row: 4;
+/*height: 110px;
+   grid-column:  2/5;
+   grid-row: 4;*/
+}
+.image{
+    height: 50vh;
+    grid-column: 5;
+    grid-row: 5;
+}
+.extra{
+ 
+    grid-column: 2/5;
+    grid-row: 5;
+}
+
+}
+
+
+
+/* Escritorio */
+@media (min-width: 769px) {
+  
+}
